@@ -1,0 +1,15 @@
+# Archivos de entorno y configuracion local
+.env
+*.local
+
+# Dependencias
+node_modules/
+
+# Archivos del sistema operativo
+.DS_Store
+Thumbs.db
+
+# Archivos temporales de editores
+*.swp
+.vscode/
+.idea/
